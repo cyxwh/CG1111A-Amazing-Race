@@ -8,6 +8,16 @@ An mBot that drives itself through a walled maze without touching the walls. At 
 |:-:|:-:|:-:|
 | Top view | Left: self-built IR proximity sensor | Right: ultrasonic sensor |
 
+## Demo
+
+<div align="center">
+
+<a href="docs/media/demo-run-1.mp4"><img src="docs/media/demo-run-1.gif" width="240" alt="The mBot running the maze at the final demo (4× speed)"></a>
+
+*Final demo, 11 Nov 2026 (4× speed). Full-speed videos: [run 1](docs/media/demo-run-1.mp4) · [run 2](docs/media/demo-run-2.mp4)*
+
+</div>
+
 ## Highlights
 
 - **Both walls are sensed.** The Makeblock ultrasonic sensor watches the right wall. A self-built IR proximity sensor (LTE-302 emitter + LTR-301 phototransistor) watches the left wall.
@@ -133,6 +143,7 @@ tools/                  bench-test sketches for the custom circuits
   ir_check/               hold the emitter on/off for multimeter checks of the L293D
 docs/design.md          full technical write-up
 docs/images/            photos and wiring diagram
+docs/media/             demo videos (sound removed)
 ```
 
 Every sketch is compiled on each push by GitHub Actions ([compile.yml](.github/workflows/compile.yml)).
